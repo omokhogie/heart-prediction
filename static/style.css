@@ -1,0 +1,215 @@
+body {
+    margin: 0;
+    /* background-color: black; */
+}
+
+.container {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    width: 100%;
+    height: 60px;
+    background-color: rgb(35, 121, 248);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.body {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.for {
+    width: 60%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.heart {
+    width: 40%;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.image {
+    width: 95%;
+    height: 700px;
+}
+
+.flex {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+}
+
+.gender {
+    width: 80%;
+    height: 40px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.sub {
+    width: 200px;
+    height: 40px;
+    background-color: rgb(116, 162, 232);
+    color: white;
+    border-radius: 10px;
+    border-color: rgb(116, 162, 232);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.pre {
+    width: 80%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pred {
+    font-size: 25px;
+    color: rgb(35, 121, 248);
+}
+
+.red {
+    font-size: 20px;
+    color: red;
+    text-transform: capitalize;
+}
+
+.title {
+    font-size: 20px;
+    color: white;
+}
+
+.footer {
+    width: 100%;
+    height: 500px;
+    background-color: rgb(35, 121, 248);
+}
+
+.info {
+    color: rgb(116, 162, 232);
+    font-size: 20px;
+}
+
+@media only screen and (max-width: 767px) {
+    .container {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .header {
+        width: 100%;
+        height: 60px;
+        background-color: rgb(35, 121, 248);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .body {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .for {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        overflow-wrap: anywhere;
+    }
+    .heart {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .image {
+        width: 95%;
+        height: 300px;
+    }
+    .flex {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .gender {
+        width: 80%;
+        height: 50px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        border-color: rgb(116, 162, 232);
+    }
+    .sub {
+        width: 200px;
+        height: 50px;
+        background-color: rgb(116, 162, 232);
+        color: white;
+        border-radius: 10px;
+        border-color: rgb(116, 162, 232);
+        margin-bottom: 10px;
+        font-size: 20px;
+    }
+    .pre {
+        width: 80%;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .pred {
+        font-size: 25px;
+        color: rgb(35, 121, 248);
+    }
+    .red {
+        font-size: 20px;
+        color: red;
+        text-transform: capitalize;
+    }
+    .title {
+        font-size: 20px;
+        color: white;
+    }
+    .footer {
+        width: 100%;
+        height: 500px;
+        background-color: rgb(35, 121, 248);
+    }
+    .info {
+        color: rgb(116, 162, 232);
+        font-size: 18px;
+    }
+}

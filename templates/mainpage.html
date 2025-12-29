@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h5 class="title">Predicting Heart Disease</h5>
+        </div>
+        <div class="body">
+            <div class="pre">
+                <p class="pred">{{ prediction if prediction else "Enter values to predict" }}</p>
+            </div>
+            <div class="flex">
+                <div class="heart">
+                    <img src="{{ url_for('static', filename='image/aakash_672045839.png') }}" class="image">
+                </div>
+                <form action="/predict" method="post" class="for">
+                    <input type="text" class="gender" name="age" placeholder="Age">
+                   
+                    <input type="text" class="gender" name="gender" placeholder="Gender">
+                
+                    <input type="text" class="gender" name="cheat pain" placeholder="Chest Pain">
+                    <input type="text" class="gender" name="restingbp" placeholder="Resting BP">
+                    <input type="text" class="gender" name="serumcholestrol" placeholder="Serum Cholesterol">
+                    
+                    <input type="text" class="gender" name="fastingbloodsugar" placeholder="Fasting Blood Sugar">
+                    <input type="text" class="gender" name="restingrelectro" placeholder="Resting Electro">
+                    <input type="text" class="gender" name="maxheartrate" placeholder="Max Heart Rate">
+                   
+                    <input type="text" class="gender" name="exerciseangia" placeholder="Exercise Angina">
+                    <input type="text" class="gender" name="slope" placeholder="Slope">
+                    <input type="text" class="gender" name="noofmajorvessels" placeholder="No of Major Vessels">
+                    <input type="text" class="gender" name="oldpeak" placeholder="Oldpeak">
+                    <input type="submit" value="Submit" class="sub">
+                </form>
+            </div>
+        </div>
+        <div class="footer"></div>
+    </div>
+</body>
+
+</html>
